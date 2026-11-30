@@ -1,0 +1,9 @@
+== (1) 權重 ==
+  k02：t_lp +1.47  o_lp +1.24  t_top1 -0.22  o_top1 -0.04  t_likc_we0 +0.78  t_likc_we1 +0.71  t_likc_we2 +0.14  o_likc_we0 +0.68  o_likc_we1 +1.94  o_likc_we2 +2.61
+  k03：t_lp +1.44  o_lp +1.28  t_likc_we0 +0.73  t_likc_we1 +0.69  t_likc_we2 -0.02  o_likc_we0 +0.79  o_likc_we1 +1.87  o_likc_we2 +2.59
+  k04：t_lp +1.33  o_lp +1.14  t_ent +0.05  o_ent +0.02  t_likc_we0 +0.81  t_likc_we1 +0.73  t_likc_we2 +0.17  o_likc_we0 +0.73  o_likc_we1 +1.87  o_likc_we2 +2.65
+  k06：t_lp +0.88  o_lp +1.74  t_ent +0.24  o_ent -0.08  t_likc_we0 +0.69  t_likc_we1 +0.78  t_likc_we2 +0.17  o_likc_we0 +0.64  o_likc_we1 +2.02  o_likc_we2 +2.61
+== (2) 換折、換測試題 ==
+  V0      全部 0.7401  保留 0.7425  驗證 0.7302  [56s]
+  Vdl     全部 0.7421  保留 0.7463  驗證 0.7255 | 對 V0 +0.0021 ± 0.0016（保留 +0.0037、驗證 -0.0047）  [109s]
+  Vdl+R1  全部 0.7414  保留 0.7461  驗證 0.7228 | 對 V0 +0.0013 ± 0.0016（保留 +0.0035、驗證 -0.0074）  [229s]

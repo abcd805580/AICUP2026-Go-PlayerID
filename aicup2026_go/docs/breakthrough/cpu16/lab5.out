@@ -1,0 +1,15 @@
+載入四主幹：保留 31520 題 / 788 位、驗證 15760 題 / 197 位、盤數 17282 / 4879  [9s]
+A0：四主幹 + robust（σ_u=0）       保留 0.7411 (nll 0.9938)  驗證 0.7297 (nll 0.9371)  [41s]
+    參數 {'log_tau_t': -1.066, 'log_tau_o': -0.646, 'log_sigma_b': 0.31, 'log_sigma_m': -0.463, 'delta_kyu': 0.31, 'delta_dan': 0.821, 'logit_eps_o': -0.093}
+G0 對手 保留：兩半殘差相關 +0.580 [+0.499, +0.663]  共用≈0.49 級、每半獨立≈0.42 級（767 位玩家）
+G0 對手 驗證：兩半殘差相關 +0.533 [+0.411, +0.630]  共用≈0.49 級、每半獨立≈0.46 級（192 位玩家）
+G0 自己 保留：兩半殘差相關 +0.854 [+0.824, +0.879]  共用≈0.73 級、每半獨立≈0.30 級（767 位玩家）
+G0 自己 驗證：兩半殘差相關 +0.779 [+0.675, +0.853]  共用≈0.68 級、每半獨立≈0.36 級（192 位玩家）
+   對手 級位 (D–A)：相關 +0.636（375 位）
+   對手 段位 (1D–6D)：相關 +0.540（584 位）
+./docs/breakthrough/cpu16/lab5.py:70: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+  if self.o.get("u") and float(su) > 1e-6:
+G3：σ_u 一起學（9 點 ±2）           保留 0.7388 (nll 0.9927)  驗證 0.7249 (nll 0.9351) | 保留 -0.0023±0.0019  驗證 -0.0048±0.0039  [593s]
+    參數 {'log_tau_t': -1.381, 'log_tau_o': -0.912, 'log_sigma_b': 0.222, 'log_sigma_m': -1.761, 'delta_kyu': 0.451, 'delta_dan': 0.557, 'logit_eps_o': -2.345, 'log_sigma_u': -0.874} σ_u = 0.417
+完成 [643s]

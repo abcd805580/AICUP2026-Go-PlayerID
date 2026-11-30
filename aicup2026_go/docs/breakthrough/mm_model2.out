@@ -1,0 +1,16 @@
+scratch/brk/mm_model.py:33: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)
+  A = torch.sparse_coo_tensor(np.vstack([rows, cols]), np.ones(len(rows), np.float32), (len(qs), len(T))).coalesce()
+保留玩家 788 位 / 31520 題
+  現在的線性合併（6 權重 + β）          0.7347  對數損失 0.9961｜加平移 0.7378
+  階層 + 配對 + 讓先（完整）           0.7366（比線性 +0.0019 ± 0.0037） 對數損失 1.0052｜加平移 0.7398（+0.0020 ± 0.0036）  5盤 0.696 10盤 0.739 15盤 0.760 20盤 0.781
+     γ = -0.510
+     參數：τ_t 0.402 τ_o 0.244 σ_b 1.31 級 σ_m 0.58 級 δ(級位) 0.30 δ(段位) 0.76
+  完整 + 盤數溫度 γ                0.7346（比線性 -0.0001 ± 0.0038） 對數損失 1.0035｜加平移 0.7353（-0.0025 ± 0.0035）  5盤 0.689 10盤 0.733 15盤 0.759 20盤 0.776
+
+驗證玩家 197 位：現在交的 0.7116；只用 k02 線性 + 平移 0.7126
+  只用 k02、換成階層模型 + 平移 0.7253（比 k02 線性 +0.0127 ± 0.0057；比現在交的 +0.0137 ± 0.0057）
+  只用 k02、階層模型 + γ + 平移 0.7254（比現在交的 +0.0138 ± 0.0073）
+  另一組抽題（種子 11）：現在交的 0.7102，k02 階層 + 平移 0.7265（+0.0162 ± 0.0061）
+  另一組抽題（種子 22）：現在交的 0.7097，k02 階層 + 平移 0.7242（+0.0146 ± 0.0058）
+  另一組抽題（種子 33）：現在交的 0.7123，k02 階層 + 平移 0.7266（+0.0143 ± 0.0058）
+  四個合併、k02 換成階層模型 + 平移 0.7254（比現在交的 +0.0138 ± 0.0073）
